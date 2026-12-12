@@ -1,0 +1,67 @@
+/* ==========================================================================
+   EduTrack Print Stylesheet (PDF Export via Browser Print API)
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 11pt;
+  }
+
+  .login-shell,
+  .sidebar,
+  .sidebar-backdrop,
+  .topbar,
+  .no-print,
+  .toast-container,
+  .modal-backdrop {
+    display: none !important;
+  }
+
+  .main-wrapper {
+    margin-left: 0 !important;
+  }
+
+  .main-content {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .card,
+  .report-sheet {
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    border-radius: 6px !important;
+    break-inside: avoid;
+  }
+
+  .report-sheet {
+    padding: 0 !important;
+    border: none !important;
+  }
+
+  .data-table th {
+    background: #f1f5f9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .badge {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
