@@ -117,21 +117,19 @@ window.EduTrack = window.EduTrack || {};
         totalClasses += Number(rawAtt.total);
       }
 
-      if (markResult || rawAtt) {
-        subjects.push({
-          code: subj.code,
-          name: subj.name,
-          mark: markResult,
-          attendance: rawAtt
-            ? {
-                attended: Number(rawAtt.attended),
-                total: Number(rawAtt.total),
-                percentage: attPct,
-                isLow: lowAttendance
-              }
-            : null
-        });
-      }
+      subjects.push({
+        code: subj.code,
+        name: subj.name,
+        mark: markResult,
+        attendance: rawAtt
+          ? {
+              attended: Number(rawAtt.attended),
+              total: Number(rawAtt.total),
+              percentage: attPct,
+              isLow: lowAttendance
+            }
+          : null
+      });
     });
 
     const overallPercentage = sumMax > 0 ? round1((sumTotal / sumMax) * 100) : 0;

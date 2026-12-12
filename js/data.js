@@ -6,7 +6,7 @@
 window.EduTrack = window.EduTrack || {};
 
 (function (ns) {
-  const STORAGE_KEY = 'edutrack_state_v1';
+  const STORAGE_KEY = 'edutrack_state_v2';
   const SESSION_KEY = 'edutrack_session_v1';
 
   const DEFAULT_CONFIG = {
@@ -100,6 +100,20 @@ window.EduTrack = window.EduTrack || {};
           semester: 5,
           academicYear: '2025-26',
           marks: {
+            1: {
+              KAS101T: { internal: 22, practical: 15, endSem: 33 },
+              KAS103T: { internal: 23, practical: 16, endSem: 35 },
+              KEE101T: { internal: 20, practical: 14, endSem: 30 },
+              KCS101T: { internal: 25, practical: 17, endSem: 38 },
+              KWS101P: { internal: 24, practical: 17, endSem: 36 }
+            },
+            2: {
+              KAS202T: { internal: 21, practical: 15, endSem: 32 },
+              KAS203T: { internal: 24, practical: 16, endSem: 36 },
+              KEC201T: { internal: 22, practical: 15, endSem: 34 },
+              KME201T: { internal: 20, practical: 14, endSem: 31 },
+              KCS201P: { internal: 26, practical: 18, endSem: 40 }
+            },
             3: {
               KCS301: { internal: 22, practical: 16, endSem: 36 },
               KCS302: { internal: 20, practical: 15, endSem: 31 },
@@ -123,6 +137,20 @@ window.EduTrack = window.EduTrack || {};
             }
           },
           attendance: {
+            1: {
+              KAS101T: { attended: 34, total: 40 },
+              KAS103T: { attended: 36, total: 42 },
+              KEE101T: { attended: 32, total: 40 },
+              KCS101T: { attended: 37, total: 40 },
+              KWS101P: { attended: 35, total: 40 }
+            },
+            2: {
+              KAS202T: { attended: 35, total: 42 },
+              KAS203T: { attended: 37, total: 42 },
+              KEC201T: { attended: 33, total: 40 },
+              KME201T: { attended: 31, total: 40 },
+              KCS201P: { attended: 38, total: 40 }
+            },
             3: {
               KCS301: { attended: 36, total: 42 },
               KCS302: { attended: 34, total: 42 },
@@ -156,6 +184,20 @@ window.EduTrack = window.EduTrack || {};
           semester: 5,
           academicYear: '2025-26',
           marks: {
+            1: {
+              KAS101T: { internal: 19, practical: 14, endSem: 28 },
+              KAS103T: { internal: 18, practical: 13, endSem: 25 },
+              KEE101T: { internal: 17, practical: 13, endSem: 24 },
+              KCS101T: { internal: 21, practical: 15, endSem: 31 },
+              KWS101P: { internal: 20, practical: 14, endSem: 29 }
+            },
+            2: {
+              KAS202T: { internal: 18, practical: 13, endSem: 26 },
+              KAS203T: { internal: 17, practical: 12, endSem: 23 },
+              KEC201T: { internal: 19, practical: 14, endSem: 27 },
+              KME201T: { internal: 18, practical: 13, endSem: 25 },
+              KCS201P: { internal: 22, practical: 15, endSem: 32 }
+            },
             3: {
               KCS301: { internal: 20, practical: 14, endSem: 29 },
               KCS302: { internal: 18, practical: 13, endSem: 26 },

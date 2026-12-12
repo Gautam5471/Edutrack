@@ -10,11 +10,8 @@ window.EduTrack = window.EduTrack || {};
   let marksSearch = '';
   let marksSort = { key: 'code', dir: 'asc' };
 
-  function getAvailableSemesters(student) {
-    const set = new Set([Number(student.semester)]);
-    Object.keys(student.marks || {}).forEach((s) => set.add(Number(s)));
-    Object.keys(student.attendance || {}).forEach((s) => set.add(Number(s)));
-    return Array.from(set).sort((a, b) => a - b);
+  function getAvailableSemesters() {
+    return [1, 2, 3, 4, 5, 6, 7, 8];
   }
 
   function renderSemesterSelector(student) {
